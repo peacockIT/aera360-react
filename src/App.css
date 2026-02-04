@@ -1,38 +1,88 @@
-.App {
-  text-align: center;
+/* =======================================
+	GLOBAL
+	------- */
+:root {
+    --text-color: #010102;
+    --background-color: #FCFCFC;
+
+    --bg-alpha: 70%;
+
+	--background-gradient: radial-gradient(circle at top left, rgba(222, 173, 255, 0.0), transparent var(--bg-alpha)), /* #DEADFF */
+                       radial-gradient(circle at top right, rgba(153, 155, 255, 0.0), transparent var(--bg-alpha)), /* #999BFF */
+                       radial-gradient(circle at bottom left, rgba(255, 163, 244, 0.54), transparent var(--bg-alpha)), /* #FFA3F4 */
+                       radial-gradient(circle at bottom right, rgba(168, 158, 255, 0.61), transparent var(--bg-alpha)); /* #A89EFF */
+
+    --section-gap: 80px;
+    --max-width: 800;
+    --alpha: 50%;
+    --padding-left: 50px;
+    --padding-right: 50px;
+
+    --font-family: 'Manrope', sans-serif;
+    --font-family-2: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+
+    --font-size: 1.123rem; /*1.1rem*/
+    --font-size-smaller: 1.123rem;
+    --font-size-big: 1.38rem;
+
+    --font-size-sm-1: 0.9rem;
+    --font-size-sm-2: 1.0rem;
+
+    --section-padding: 80px;
+
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 16px;
+    --border-radius-xl: 32px;
+
+    --margin-negative: calc(var(--padding) * -1);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size) !important;
+    margin: 0;
+    background: var(--background-gradient);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    /* overflow-y: auto; */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+body.light-theme {
+    --lp-background-color: #ffffff;
+    --lp-text-color: #010102;
+    --background-gradient: #ffffff;
+
+    --lp-background-gradient:
+        radial-gradient(circle at 20% 25%, rgba(74, 247, 171, 0.15), transparent 60%), /* mint-grünlich */
+        radial-gradient(circle at 80% 20%, rgba(74, 209, 247, 0.18), transparent 65%), /* cyan-bläulich */
+        radial-gradient(circle at 25% 80%, rgba(74, 230, 112, 0.12), transparent 70%), /* leichtes grün-gelb */
+        radial-gradient(circle at 85% 85%, rgba(74, 154, 247, 0.15), transparent 75%), /* kühles blau */
+        radial-gradient(circle at center, rgba(255, 255, 255, 0.04), transparent 70%); /* leichtes inneres Glühen */
+
+    background-color: var(--lp-background-color);
+    background-image: var(--lp-background-gradient);
+    color: var(--lp-text-color);
+
+    background-color: #fff !important;
+    background-image: none !important;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
+body.dark-theme {
+    --lp-background-color: #111f33;
+    --lp-text-color: #ffffff;
+    --lp-background-gradient:
+        radial-gradient(circle at 20% 25%, rgba(74, 247, 171, 0.15), transparent 60%), /* mint-grünlich */
+        radial-gradient(circle at 80% 20%, rgba(74, 209, 247, 0.18), transparent 65%), /* cyan-bläulich */
+        radial-gradient(circle at 25% 80%, rgba(74, 230, 112, 0.12), transparent 70%), /* leichtes grün-gelb */
+        radial-gradient(circle at 85% 85%, rgba(74, 154, 247, 0.15), transparent 75%), /* kühles blau */
+        radial-gradient(circle at center, rgba(255, 255, 255, 0.04), transparent 70%); /* leichtes inneres Glühen */
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+    background-color: var(--lp-background-color);
+    background-image: var(--lp-background-gradient);
+	/*background-image: url('https://huon.love/wp-content/uploads/huon/images/landingpages/loveletter-music-essentials/hmfe-3d-world.jpg');*/
+    color: var(--lp-text-color);
 }

@@ -1,0 +1,1064 @@
+@charset "UTF-8";
+
+
+
+/* === QUESTIONAIR === */
+.huon-landingpage-section.is-gated {
+    display: none;
+}
+
+.huon-landingpage-section.is-visible {
+    display: block;
+    animation: huonFadeIn 0.6s ease forwards;
+}
+
+.huon-landingpage-section.question {
+	height: 400px;
+}
+
+@keyframes huonFadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Question UI */
+.huon-question {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.huon-landingpage-section:has(.huon-question.answered) {
+    display: none;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transition: all 0.5s ease;
+}
+
+.huon-question-answers {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.huon-answer {
+    padding: 18px 18px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: all .25s ease;
+    color: white;
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+	.huon-answer {
+	    padding: 18px 18px;
+	    font-size: 18px;
+	}
+}
+
+.huon-answer:hover {
+    background: rgba(255,255,255,0.12);
+    transform: translateY(-1px);
+}
+
+
+
+/* === Landingpage Sections === */
+
+/*.huon-landingpage-section.centered .huon-landingpage-section-html h3,*/
+.huon-landingpage-section.centered,
+.huon-landingpage-section.centered .huon-landingpage-section-title,
+.huon-landingpage-section.centered .huon-landingpage-section-subtitle,
+.huon-landingpage-section.centered .huon-landingpage-section-html,
+.huon-landingpage-section.centered .huon-landingpage-section-html p
+{
+    text-align: center !important;
+}
+
+
+.huon-landingpage-section-title {
+	/*font-family: 'Archivo Black';*/
+	font-size:40px;
+	font-weight:800;
+	line-height: 1.2;
+    letter-spacing: 0.0em;
+}
+.huon-landingpage-section-subtitle {
+	font-size:20px;
+	font-weight:600;
+
+}
+.huon-landingpage-section-html {
+	text-align: left;
+}
+.huon-landingpage-section-html p {
+	text-align: left;
+}
+.huon-landingpage-section-image-container {
+}
+.huon-landingpage-section-image {
+	margin-top: 20px !important;
+    /*max-width: 200px !important;*/
+    /*max-width: 70% !important;*/
+    opacity: 0.9 !important;
+    filter: drop-shadow(0 6px 16px rgba(0,0,0,0.2)) !important;
+
+    height: auto !important;
+    display: block !important;
+    margin: 20px auto 0px !important;
+    border-radius: var(--border-radius-md) !important;
+}
+
+
+.huon-landingpage-section-video {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto 0px;
+}
+
+.huon-landingpage-section-video:first-child {
+    margin-top: 0;
+}
+
+.huon-landingpage-section-video video {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.35);
+    background-color: #000;
+    max-height: 70vh;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .huon-landingpage-section-video video {
+        border-radius: 10px;
+    }
+}
+
+
+/* === info === */
+.huon-landingpage-section.info {
+    text-align: center;
+    /*padding: 2.2rem 1.6rem;*/
+    background: rgba(0,0,0,0.35);
+    color: #fff;
+    max-width: 860px;
+    margin: 0 auto;
+    /*border-radius: 14px;*/
+    backdrop-filter: blur(14px);
+}
+.huon-landingpage-section.info .huon-landingpage-section-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+}
+.huon-landingpage-section.info .huon-landingpage-section-html {
+    font-size: 1rem;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+
+
+
+
+
+
+
+/* === huon-why-works-section === */
+
+.huon-why-works-section {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.huon-why-works-text {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    opacity: 0.9;
+    margin: 1rem auto 2rem;
+    max-width: 720px;
+}
+
+.huon-why-works-imagewrap img {
+    max-width: 280px;
+    opacity: 0.9;
+    filter: drop-shadow(0 6px 16px rgba(0,0,0,0.2));
+}
+
+/* === go-to-checkout-form-button === */
+
+.go-to-checkout-form-button {
+    background-color: rgb(240, 223, 164);
+    color: rgb(49, 51, 63);
+    text-decoration: none;
+    padding: 15px 20px;
+    margin: 0px auto 20px;
+    border-color: rgba(0, 0, 0, 0.5);
+    border-width: 3px;
+    border-style: solid;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    width: auto;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+
+/* === Features Section (What You Receive) — Refined === */
+
+.huon-features-section {
+    /*padding: 4.5rem 2rem;*/
+    text-align: center;
+    color: #ffffff;
+}
+
+.huon-features-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: 20px;
+}
+
+/* Wenn Features List das LETZTE Child ist → kein Abstand */
+.huon-section-content > .huon-features-list:last-child {
+    margin-bottom: 0;
+}
+
+/* Wenn direkt danach HTML-Section kommt → Abstand beibehalten */
+.huon-section-content:has(> .huon-features-list + .huon-landingpage-section-html)
+> .huon-features-list {
+    margin-bottom: 20px;
+}
+
+.huon-features-list + .huon-landingpage-section-html {
+    margin: 0 auto;
+    max-width: 400px;
+}
+
+/* Single feature row */
+.huon-feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    text-align: left;
+    font-size: 1.15rem;
+    font-weight: 500;
+    line-height: 1.55;
+    color: rgba(255,255,255,0.92);
+}
+
+/* Remove last divider */
+.huon-feature-item:last-child {
+    border-bottom: none;
+}
+
+/* Checkmark */
+.huon-feature-icon {
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+    color: #f0dfa4; /* warm gold accent */
+    opacity: 0.9;
+}
+
+/* Text */
+.huon-feature-text {
+    flex: 1;
+}
+
+/* Subtle hover (desktop only) */
+@media (hover: hover) {
+    .huon-feature-item:hover {
+        color: #ffffff;
+    }
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .huon-feature-item {
+        font-size: 1rem;
+        padding: 0.9rem 0;
+    }
+}
+
+
+/* ============================
+   VALUE SECTION
+   ============================ */
+
+.huon-value-section {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.08));
+    backdrop-filter: blur(12px);
+    /*border-radius: 18px;*/
+    margin: 50px auto;
+    max-width: 680px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.huon-value-title {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    margin-bottom: 10px !important;
+    color: #ffffff !important;
+}
+
+.huon-value-subtitle {
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    margin-bottom: 25px !important;
+    color: #ffe0b2 !important;
+}
+
+.huon-value-subtitle::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 2px;
+    background: linear-gradient(90deg, #ffdd99, #fff4cc);
+    margin: 18px auto 0 auto;
+    border-radius: 2px;
+}
+
+.huon-value-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.huon-value-list-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 18px;
+    padding: 10px 0;
+    color: #ffffff;
+    line-height: 1.4;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.huon-value-list-item:last-child {
+    border-bottom: none;
+}
+
+.huon-value-check {
+    color: #90ff90; /* soft mint green checkmark */
+    font-weight: bold;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+
+/* === Audio Player === */
+.huon-audio-demo {
+    margin: 20px 0 0px;
+    text-align: center;
+}
+.huon-audio-demo audio {
+    width: 100%;
+    max-width: 420px;
+    height: 40px;
+    border-radius: 6px;
+}
+.huon-audio-text {
+	text-align: center;
+}
+
+/* === Video Player === */
+
+.huon-video-demo {
+    width: 100%;
+    max-width: 900px;
+    margin: 40px auto 0px;
+}
+
+.huon-video-demo video {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.35);
+    background-color: #000; /* falls Video schwarz beginnt, sieht sauber aus */
+    max-height: 70vh; /* verhindert Monstergrößen auf großen Screens */
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .huon-video-demo video {
+        border-radius: 10px;
+    }
+}
+
+
+/* === About Section === */
+
+.huon-landingpage-section .profile-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    /*padding: 60px;*/
+
+    /*background: var(--lp-background-gradient-pro);*/
+    /*border-radius: 12px;*/
+}
+
+/* Profile Image */
+.profile-image {
+    width: 200px;
+    /*height: 280px;*/
+    height: auto !important;
+    object-fit: cover;
+    object-position: 100%;
+    border-radius: 50% !important;
+    flex-shrink: 0;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* Profile text (next to image) */
+.profile-header .profile-text {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+}
+
+.profile-header .profile-text h2 {
+    font-size: 1.8rem;
+    margin: 0;
+    margin-bottom: 12px;
+    color: #1b1b1b;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.profile-header .profile-text p.bio {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 0;
+    max-width: 200px;
+}
+
+.profile-header.dark .profile-text h2,
+.profile-header.dark .profile-text p.bio {
+	color: #fff;
+}
+
+
+
+/* === COURSES STACK === */
+.huon-landingpage-section-html + .huon-courses {
+    margin-top: 30px;
+}
+
+.huon-courses {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* Single course block */
+.huon-course-inner {
+    background: rgba(255,255,255,0.16);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    padding: 10px;
+}
+
+.huon-course-outcome {
+    /* background: rgba(255, 255, 255, 0.16); */
+    backdrop-filter: blur(6px);
+    /* border: 1px solid rgba(255, 255, 255, 0.1); */
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-align: center;
+    padding: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+    font-size: 16px;
+    opacity: 0.7;
+}
+
+/* Header (always visible) */
+.huon-course-header {
+    display: flex;
+    gap: 1rem;
+    /*padding: 1.2rem;*/
+    cursor: pointer;
+}
+
+/* Image */
+.huon-course-image {
+    width: 140px;
+    height: 90px;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.huon-course-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text block */
+.huon-course-headline {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    /*padding: 10px 0px;*/
+}
+
+.huon-course-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.huon-course-subtitle {
+    font-size: 0.9rem;
+    opacity: 0.85;
+    line-height: 1.4;
+}
+
+/* Expandable body */
+.huon-course-body {
+    display: none;
+    padding: 10px 20px 20px 20px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+/* Open state */
+.huon-course-inner.is-open .huon-course-body {
+    display: block;
+}
+
+.huon-course-inner.is-open {
+    background: rgba(255,255,255,0.22);
+}
+
+/* === Toggle Arrow === */
+
+.huon-course-toggle {
+    margin-left: auto;
+    width: 18px;
+    height: 18px;
+    position: relative;
+    opacity: 0.7;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    /*padding: 30px 30px 0 0;*/
+}
+
+/* Pfeil bauen */
+.huon-course-toggle::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid rgba(255,255,255,0.8);
+    border-bottom: 2px solid rgba(255,255,255,0.8);
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+/* Hover */
+.huon-course-header:hover .huon-course-toggle {
+    opacity: 1;
+}
+
+/* Open state: Pfeil dreht sich */
+.huon-course-inner.is-open .huon-course-toggle {
+    transform: rotate(180deg);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .huon-course-header {
+        gap: 0.8rem;
+    }
+
+    .huon-course-image {
+        width: 110px;
+        height: 75px;
+    }
+
+    .huon-course-title {
+        font-size: 1rem;
+    }
+}
+
+
+
+/* === Steps Section === */
+
+.huon-steps {
+    max-width: 640px;
+    margin: 30px auto 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.huon-step {
+    display: flex;
+    /*align-items: flex-start;*/
+    align-items: center;
+    gap: 16px;
+    border-radius: 12px;
+
+    padding-left: 4px;
+    padding: 10px;
+}
+body.light-theme .huon-step {
+	border: solid 1px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-theme .huon-step {
+	border: solid 1px rgba(255, 255, 255, 1.0);
+}
+
+.huon-step-icon {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.06);
+    color: #000;
+
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.huon-step-content {
+    flex: 1;
+}
+
+.huon-step-title {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 600;
+    color: #000;
+    text-align: left;
+}
+
+.dark-theme .huon-step-icon {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
+.dark-theme .huon-step-title {
+    color: #fff;
+}
+
+.huon-step-icon {
+    background: transparent;
+    border: 1px solid rgba(0,0,0,0.15);
+}
+
+.huon-step-icon {
+    box-shadow: 0 0 0 4px rgba(0,0,0,0.03);
+}
+
+
+/* === USP Section === */
+
+.huon-landingpage-section.usps {
+    /*text-align: center;
+    padding: 4rem 0;*/
+}
+
+.huon-usps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.huon-usps-item {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 1.6rem;
+    border-radius: 14px;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.huon-usps-item.hidden {
+    display: none;
+}
+
+/* === ⭐ NEW: unified image height + cover === */
+.huon-usps-image {
+    width: 100%;
+    height: 180px;        /* <-- einheitliche Höhe */
+    border-radius: 10px;
+    overflow: hidden;     /* <-- wichtig */
+    margin-bottom: 1rem;
+}
+
+.huon-usps-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* <-- Bild füllt sauber den Container */
+    object-position: center;
+    display: block;
+}
+
+/* Titles & text */
+.huon-usps-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+}
+
+.huon-usps-text {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    opacity: 0.9;
+}
+
+/* Button */
+.huon-usps-show-more {
+    margin-top: 2.5rem;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.9rem 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.huon-usps-show-more:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-1px);
+}
+
+/* === Mobile === */
+@media (max-width: 768px) {
+
+    .huon-usps-grid {
+        grid-template-columns: 1fr;
+        gap: 1.4rem;
+    }
+
+    .huon-usps-item {
+        padding: 1.2rem;
+    }
+
+    .huon-usps-image {
+        height: 150px;     /* etwas kleiner auf mobile */
+    }
+
+    .huon-usps-title {
+        font-size: 1rem;
+    }
+
+    .huon-usps-text {
+        font-size: 0.9rem;
+    }
+}
+
+
+/* === Review Section === */
+
+.huon-reviews-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 1.8rem;
+	max-width: 960px;
+    margin: 30px auto 0;
+	transition: max-height 0.5s ease, opacity 0.5s ease;
+	overflow: hidden;
+    margin-bottom: 20px;
+}
+
+/* Wenn Features List das LETZTE Child ist → kein Abstand */
+.huon-section-content > .huon-reviews-grid:last-child {
+    margin-bottom: 0;
+}
+
+/* Wenn direkt danach HTML-Section kommt → Abstand beibehalten */
+.huon-section-content:has(> .huon-reviews-grid + .huon-landingpage-section-html)
+> .huon-reviews-grid {
+    margin-bottom: 20px;
+}
+
+.huon-reviews-grid + .huon-landingpage-section-html {
+    margin: 0 auto;
+    max-width: 400px;
+}
+
+.huon-review-item {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid #ffffff7d;
+	padding: 1.4rem 1.6rem;
+	border-radius: 10px;
+	text-align: left;
+	font-size: 0.95rem;
+	line-height: 1.6;
+	transition: opacity 0.3s ease, transform 0.3s ease;
+	box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    border-left: solid 4px #aaa;
+}
+
+.huon-review-item.hidden {
+	display: none;
+}
+/* === Review Images === */
+
+.huon-review-image-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0.8rem;
+}
+
+.huon-review-image {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255,255,255,0.6);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .huon-review-image {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+
+.huon-review-author {
+	margin-top: 0.8rem;
+	font-weight: 600;
+	opacity: 0.8;
+	text-align: right;
+	font-size: 0.85rem;
+}
+
+.huon-show-more {
+	margin-top: 3rem;
+	background: rgba(255,255,255,0.1);
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	padding: 0.9rem 2rem;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.huon-show-more:hover {
+	background: rgba(255,255,255,0.2);
+	transform: translateY(-1px);
+}
+
+
+/* === 🌐 Responsive Tweaks === */
+
+/* Tablet (≤ 900px) */
+@media (max-width: 900px) {
+	.huon-reviews-grid {
+		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+		gap: 1.4rem;
+	}
+	.huon-review-item {
+		padding: 1.2rem 1.4rem;
+		font-size: 0.9rem;
+	}
+}
+
+/* Mobile (≤ 600px) */
+@media (max-width: 600px) {
+	.huon-reviews-grid {
+		grid-template-columns: 1fr; /* alles untereinander */
+		gap: 1.2rem;
+	}
+	.huon-review-item {
+		padding: 1rem 1.2rem;
+		font-size: 0.9rem;
+		line-height: 1.5;
+	}
+	.huon-show-more {
+		margin-top: 2rem;
+		width: 100%;
+		font-size: 0.95rem;
+		padding: 0.8rem 1.2rem;
+	}
+	.huon-review-author {
+		font-size: 0.8rem;
+		text-align: left;
+		margin-top: 0.4rem;
+	}
+}
+
+/* Extra small (≤ 400px) */
+@media (max-width: 400px) {
+	.huon-review-item {
+		font-size: 0.88rem;
+		padding: 0.9rem 1rem;
+	}
+	.huon-show-more {
+		font-size: 0.9rem;
+		padding: 0.8rem 1rem;
+	}
+}
+
+
+
+
+
+
+/* === CTA Offer Wrapper === */
+.cta-offer {
+	display: flex;
+	align-items: stretch;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 1rem;
+	margin-top: 2rem;
+}
+
+/* === Discount Badge === */
+.badge-heading  {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+    justify-content: flex-start;
+    justify-content: space-between;
+	gap: 12px;
+	color: #fff;
+	/*color: #231233;*/
+	border-radius: 15px;
+	font-size: 16px;
+	font-weight: 600;
+	/*text-align: center;*/
+	line-height: 1.4;
+	backdrop-filter: blur(6px);
+	min-height: 30px;
+	margin-bottom: 15px;
+
+	padding: 12px 22px;
+	width: calc(100% - 44px);
+}
+.badge-left,
+.badge-right {
+	display: inline-flex;
+	align-items: center;
+    justify-content: flex-start;
+	gap: 12px;
+    /*width: 50%;*/
+}
+.badge-right
+{
+    justify-content: flex-end;
+    text-align: right;
+    /*width: 50%;*/
+}
+
+.badge-tag {
+	background: rgba(255,255,255,0.2);
+	border-radius: 15px;
+	padding: 0.2rem 0.6rem;
+	/*font-size: 0.75rem;*/
+	/*font-weight: 600;*/
+}
+
+.discount-badge {
+	background: linear-gradient(90deg, #c084fc 0%, #60a5fa 100%);
+	background: linear-gradient(90deg, #c084fc85 0%, #60a5fa7d 100%);
+	/*color: #fff;*/
+}
+
+.discount-badge .old-price {
+	text-decoration: line-through;
+	opacity: 0.85;
+}
+
+.discount-badge .new-price {
+	font-size: 1rem;
+	font-weight: 700;
+}
+
+.discount-badge .promo-icon {
+	font-size: 1.1rem;
+	opacity: 0.85;
+}
+
+/* === Guarantee Badge === */
+.guarantee-badge {
+	/*background: linear-gradient(90deg, #3e79c3 0%, #1292a5 100%);*/
+	background: linear-gradient(90deg, #3fa78e 0%, #2e8ec3 100%);
+    background: linear-gradient(90deg, #3fa78e7a 0%, #2e8ec37d 100%);
+	/*color: #fff;*/
+}
+
+.guarantee-badge .guarantee-icon {
+	font-size: 1.1rem;
+	opacity: 0.85;
+}
+
+/* === Responsive Fix === */
+@media (max-width: 600px) {
+	.cta-offer {
+		flex-direction: column;
+        align-items: stretch;
+	}
+
+	.discount-badge,
+	.guarantee-badge {
+		width: calc(100% - 44px);
+		/*justify-content: center;*/
+		/*font-size: 0.9rem;*/
+	}
+}
